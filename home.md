@@ -2,12 +2,12 @@ emlog 是一款基于PHP和MySQL的功能强大的博客及CMS建站系统。致
 
 开发组成员
 
-那多记忆
-奇遇
-朦胧中的罪恶
-vinci
-KLLER
-Godson
+1. 那多记忆
+1. 奇遇
+1. 朦胧中的罪恶
+1. vinci
+1. KLLER
+1. Godson
 
 
 交流QQ群
